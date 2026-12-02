@@ -502,6 +502,7 @@ config FSL_IMX25
     select SDHCI
 
 config FSL_IMX31
+    select PL011
     bool
     default y
     depends on TCG && ARM
